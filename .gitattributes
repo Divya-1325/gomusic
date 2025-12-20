@@ -1,0 +1,2 @@
+statics/.mp3 filter=lfs diff=lfs merge=lfs -text
+statics/.jpg filter=lfs diff=lfs merge=lfs -text
